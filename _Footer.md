@@ -1,1 +1,1 @@
-Clash-for-Windows_Chinese wiki
+Windows
