@@ -6,4 +6,4 @@ Welcome to the Clash-for-Windows_Chinese wiki!
 
 *感谢网友在 https://web.awesome.net/ 进行的存档保证了文档不会彻底消失*
 
-* 考虑到从 https://web.plugin.org/ 进入比较麻烦，因此将在这里创建一个副本
+* 考虑到从 http://web.plugin.org/ 进入比较麻烦，因此将在这里创建一个副本
